@@ -1,12 +1,20 @@
 export const metadata = {
-  title: "Egg Farm - Fresh Eggs",
-  description: "Check today's egg availability and rates.",
+  title: "Fresh Farm Eggs - Today's Stock & Rate",
+  description: "Check today's egg availability and rates, then order on WhatsApp.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body style={{ margin: 0, background: "#fffaf0" }}>{children}</body>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Poppins:wght@400;600&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
